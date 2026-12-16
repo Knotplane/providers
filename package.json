@@ -1,0 +1,8 @@
+{
+  "name": "@knotplane/providers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test --experimental-strip-types test/*.test.ts", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "@types/node": "^24.10.13", "typescript": "^5.9.3" }
+}

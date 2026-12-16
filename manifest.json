@@ -1,0 +1,13 @@
+{
+  "name": "providers",
+  "version": "0.1.0",
+  "apiVersion": "knotplane.extensions/v1",
+  "capabilities": ["resource.provision", "resource.inspect", "resource.start", "resource.stop", "postgres.backup", "postgres.restore", "postgres.pitr"],
+  "resources": [
+    { "resource": "postgresql", "operations": ["provision", "inspect", "start", "stop", "backup", "restore", "pitr-baseline", "pitr-restore"] },
+    { "resource": "mysql", "operations": ["provision", "inspect", "start", "stop"] },
+    { "resource": "mariadb", "operations": ["provision", "inspect", "start", "stop"] },
+    { "resource": "valkey", "operations": ["provision", "inspect", "start", "stop"] }
+  ],
+  "hostRequirements": ["Docker API access supplied by the Agent", "persistent backup directory for PostgreSQL archives"]
+}
